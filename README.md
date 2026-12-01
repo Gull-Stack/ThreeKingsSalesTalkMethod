@@ -23,7 +23,7 @@ Every outbound message. Every landing page. Every call. Every bot's system promp
 ## Structure
 
 - `FRAMEWORKS/` — deep dive on each of the three + WizGat
-- `APPLICATIONS/` — domain playbooks (federal employees, Gull-Stack sales)
+- `APPLICATIONS/` — domain playbooks (Gull-Stack sales)
 - `OBJECTION-MATRIX.md` — per-framework responses to common objections
 - `EMAIL-RULES.md` — hard rules (no "I", no questions, directive close)
 - `SKILL.md` — Claude Code skill definition
